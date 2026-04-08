@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: orange;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    font-size: 20px;
+}
+nav ul li{
+    margin: 0 10px;
+    
+}
+
+nav img{
+   border-radius: 50%;
+   
+}
+nav ul li a:hover{
+    color: aliceblue;
+    
+}
+
+
+/* Banner */
+.banner{
+    height: 550px;
+    display: flex;
+    justify-content: space-around;
+    padding: 80px;
+   background-color: khaki;
+}
+.left{
+    height: 300px;
+    width: 500px;
+    text-align: center;
+}
+.left p{
+    padding: 30px;
+    line-height: 1.5;
+    font-size: larger;
+}
+.left button{
+    border-radius: 25px;
+    padding: 10px;
+    background-color: coral;
+    border: 2px solid white;
+    
+}
+.left a{
+    text-decoration: none;
+    color: white;
+}
+.banner img{
+    width: 350px;
+    
+}
+.categories{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   background-color: khaki;
+   
+
+
+}
+.categories button{
+    height: 35px;
+    width: 70px;
+    border-radius: 20px;
+    background-color: orange;
+    border: 2px solid white;
+    margin: 20px;
+    color: white;
+}
+
+.searchItems{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    
+}
+.searchItems input{
+    height: 40px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 8px;
+    margin-right: 50px;
+}
+.searchItems #category{
+    height: 40px;
+    width: 100px;
+    padding: 10px;
+    border-radius: 8px;
+    
+}
+footer{
+    background-color: black;
+    height: 50px;
+    color: white;
+    text-align: center;
+    /* margin-top: 40px; */
+    padding: 15px;
+    
+    
+}
+#food-items{
+    height: 250vh;
+    width: 100%;
+    /* background-color: aliceblue; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.food-cards{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: aliceblue;
+    margin: 10px;
+    border-radius: 20px;
+}
+.food-cards img{
+    height: 150px;
+    width: 150px;
+}
+
+
+/* cart page */
+.cartContainer{
+    text-align: center;
+    margin: 20px;
+}
+#cart-items{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.food-cards button{
+    height: 35px;
+    width: 100px;
+    background-color: mediumvioletred;
+    border-radius: 10px;
+    color: white;
+    border: 1px magenta;
+}
+#remove-btn{
+    background-color: red;
+    color: white;
+    height: 35px;
+    width: 90px;
+    border-radius: 20px;
+}
+.cart-summary{
+    text-align: center;
+    margin: 15px;
+
+}
+.btns button{
+    background-color: blueviolet;
+    height: 30px;
+    width: 70px;
+    border-radius: 20px;
+    color: white;
+    margin: 10px;
+    border: 2px ;
+}
+
+
+

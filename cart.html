@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <h2>FastFoodCart🍽️</h2>
+        <ul>
+            <li><a href="./Homepage.html">Home</a></li>
+            <li><a href="./Food.html">Food</a></li>
+            <li><a href="./cart.html">Cart</a></li>
+        </ul>
+
+         <div id="profile">
+            <img id="profileimg" src="" alt="profile" width="50" height="50">
+        </div>
+    </nav>
+
+
+
+    <section class="cartContainer">
+        <h2>Your Cart Items</h2>
+    </section>
+    
+
+
+
+    <section id="cart-items"></section>
+
+
+
+    <section class="cart-summary">
+        <h2 id="total-price"></h2>
+        <div class="btns">
+            <!-- <button onclick="removeItem">Remove Item</button> -->
+            <button onclick="clearCart()">Clear cart</button>
+            <button onclick="checkout()">Checkout</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+      <footer>
+        Built with ❤️ for food lovers
+      </footer>
+
+
+</body>
+<script src="./script/cart.js"></script>
+<script src="./script/home.js"></script>
+</html>

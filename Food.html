@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <h2>FastFoodCart🍽️</h2>
+        <ul>
+            <li><a href="./Homepage.html"">Home</a></li>
+            <li><a href="./Food.html">Food</a></li>
+            <li><a href="./cart.html">Cart</a></li>
+        </ul>
+        <div id="profile">
+            <img id="profileimg" src="" alt="profile" width="50" height="50">
+        </div>
+    </nav>
+
+    <!-- Search -->
+     <div class="searchItems">
+    <div id="items">
+        <input type="text" placeholder="Search food..." id="Search" oninput="applyFilter()">
+    </div>
+        <section class="searchFilter">
+        <select id="category" onchange="applyFilter()">
+
+            <!-- Each option has a value Used for filtering -->
+            <option value="All"> All </option>
+            <option value="Pizza">Pizza</option>
+            <option value="Rolls">Rolls</option>
+            <option value="Ice cream">Ice cream</option>
+            <option value="Burger">Burger</option>
+            <option value="Biryani">Biryani</option>
+        </select>
+        </section>
+     </div>
+
+     <!-- Food Items -->
+      <!-- Empty container JS will dynamically insert food cards here -->
+      <section id="food-items">
+
+      </section>
+
+      <!-- Footer -->
+       <footer>
+        Built with ❤️ for food lovers
+      </footer>
+</body>
+<script src="./script/food.js"></script>
+<script src="./script/home.js"></script>
+</html>
